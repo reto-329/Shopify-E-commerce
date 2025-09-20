@@ -1,0 +1,640 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensure padding and border are included in the element's total width and height */
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+            overflow-x: hidden; /* Hide horizontal overflow */
+        }
+
+
+        
+#nav1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    background-color: #fff;
+    color: #000;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#nav1 .logo {
+    width: 90px;
+    height: auto;
+}
+
+#nav1 form {
+    margin-right: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#nav1 input[type="search"] {
+    padding: 10px;
+    border-radius: 6px;
+    border: 2px solid grey;
+    outline: none;
+    width: 400px;
+    font-size: 16px;
+    background-color: #f1f1f1;
+    transition: width 0.3s ease-in-out;
+}
+
+#nav1 input[type="search"]::placeholder {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+#nav1 input[type="search"]:focus {
+    width: 500px;
+}
+
+#nav1 input[type="submit"] {
+    padding: 11px 20px;
+    background-color: lightgrey;
+    color: black;
+    border: 2px solid grey;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+    font-family: 'Courier New', Courier, monospace;
+}
+   
+#nav1 input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+#nav1 .links {
+    display: flex;
+    align-items: center;    
+}
+
+#nav1 .links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    margin-left: 20px;
+}
+        
+#nav1 .links a:hover {
+    color: #555;
+}
+
+
+
+
+
+/* NAV 2 EDIT */
+
+.nav2{
+    font-family: 'Courier New', Courier, monospace;
+    position: -webkit-sticky; /* For Safari */
+    position: sticky;
+    top: 0; /* Stick to the top of the viewport */
+    background-color: #ffffff; /* Background color of the sticky element */
+    z-index: 1000; /* Ensure the sticky element appears above other content */
+}
+
+ 
+/* Dropdown Button */ 
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+    color: black;
+    padding: 12px 20px;
+    text-decoration: none;
+    display: block;
+    font-size: 12px;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+    display: flex;
+}
+
+.dropdown:hover .li2{
+    display: block;
+}
+
+#nav2 ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+#nav2 ul li {
+    display: inline-block;
+} 
+
+.li1  {
+    text-decoration: none;
+    color: #333;
+    font-weight: bolder;
+    margin-left: 30px;
+}
+
+
+header {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+#nav2{
+    position: -webkit-sticky; /* For Safari */
+    position: sticky;
+    top: 0; /* Stick to the top of the viewport */
+    background-color: #ffffff; /* Background color of the sticky element */
+    padding: 10px;
+    z-index: 1000; /* Ensure the sticky element appears above other content */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Featured collection section */
+
+
+.collection{
+
+    font-size: 25px;
+    font-weight: 510;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px dotted lightgray;
+}
+
+
+
+/* footer-section */
+
+.footer-section{
+    padding: 30px;
+    background-color: #0056b3;
+    display: flex;
+    color: #fff;
+}
+
+.newsletter{
+    padding: 50px 50px;
+}
+
+.newsletter h3{
+    font-size: larger;
+}
+
+.newsletter p{
+    font-size: small;
+    padding-top: 10px;
+    font-family: Georgia;
+    line-height: 1.2;
+    letter-spacing: 1px;
+}
+
+.footer-section form{
+    margin-top: 40px;
+    margin-left: 100px;
+    color: #fff;
+}
+
+.footer-section input[type="email"] {
+    padding: 15px;
+    font-family: Georgia;
+    border: none;
+    outline: none;
+    width: 300px;
+    font-size: 14px;
+    color: white;
+    background-color: #0056b3;
+    
+}
+
+.footer-section input[type="email"]::placeholder {
+    color: white;
+}
+
+.footer-section input[type="submit"] {
+    padding: 11px 20px;
+    background-color: #0056b3;
+    font-family: Georgia;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.form-div{
+    border-bottom: 1px solid white;
+}
+   
+
+
+
+
+
+
+.footer-div{
+    display: flex;
+   justify-content: space-around;    
+    border-bottom: 2px dashed lightgray;
+    padding-bottom: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-link {
+    text-decoration: none;
+    color: #000;
+    padding-top: 10px;
+    font-family: Georgia;
+    line-height: 1.2;
+    font-size: 15px;
+    letter-spacing: 1px; 
+}
+
+.footer-div h3{
+    padding-top: 20px;
+    padding-bottom: 10px;
+    font-family: Georgia;
+}
+
+.footer-div p{
+    color: #000;
+    font-family: Georgia;
+    line-height: 1.2;
+    font-size: 15px;
+    letter-spacing: 1px;    
+}
+
+
+
+
+.socials{
+    margin-top: 30px;
+    margin-left: 80px;
+    margin-bottom: 10px;
+    display: flex;
+}
+
+.socials p{
+    padding-right: 20px;
+}
+
+.copy{
+    margin-left: 80px;
+    font-weight: 500;
+    color: #000;
+    padding-top: 10px;
+    font-family: Georgia;
+    line-height: 1.2;
+    font-size: 12px;
+    letter-spacing: 1px; 
+}
+
+
+
+
+@media only screen and (max-width: 800px) {
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensure padding and border are included in the element's total width and height */
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+            overflow-x: hidden; /* Hide horizontal overflow */
+        }
+
+    /* Adjustments for smaller screens */
+     #nav1 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #nav1 .logo {
+        margin-bottom: 10px;
+    }
+
+    #nav1 form {
+        margin: 10px 0;
+    }
+
+    #nav1 input[type="search"] {
+        width: 100%;
+    }
+
+    #nav1 input[type="submit"] {
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    #nav1 input[type="search"]:focus {
+        width: 100%;
+    }
+
+    .links {
+        margin-top: 20px;
+    }
+
+    .li1 {
+        margin: 0 10px;
+    }
+
+
+
+    /* FOOTER */
+
+    .footer-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .newsletter {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .form-div {
+        margin-left: 0;
+        margin-right: 60px;
+    }
+
+    .footer-div {
+        display: grid;
+        align-items: center;
+    }
+
+    .socials {
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .copy {
+        margin-left: 0;
+        text-align: center;
+    }
+}
+
+@media only screen and (max-width: 628px) {
+    /* Further adjustments for smaller screens */
+
+    #nav1 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #nav1 .logo {
+        margin-bottom: 10px;
+    }
+
+    #nav1 form {
+        margin: 10px 0;
+    }
+
+    #nav1 input[type="search"] {
+        width: 100%;
+    }
+
+    #nav1 input[type="submit"] {
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    #nav1 input[type="search"]:focus {
+        width: 100%;
+    }
+
+    .links {
+        margin-top: 20px;
+    }
+
+    .li1 {
+        margin: 0 4px;
+    }
+
+
+
+
+
+    /* FOOTER */
+   .footer-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .newsletter {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .form-div {
+        margin-left: 0;
+    }
+
+    .footer-div {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .socials {
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .copy {
+        margin-left: 0;
+        text-align: center;
+    }
+}
+
+@media only screen and (max-width: 615px) {
+    
+
+   
+}
+
+
+.product-main{
+    display: flex;
+    flex-wrap: wrap; /* Allow items to wrap to the next line */
+    justify-content: space-around;
+}
+
+
+
+/* Styling for product card */
+.product-card {
+    width: calc(25% - 40px); /* Adjust based on your layout */
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.product-card h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.product-card p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* Styling for Add to Cart button */
+.product-btn-container {
+    display: flex;
+    justify-content: center;
+}
+
+.add-btn {
+    padding: 10px 20px;
+    background-color: #0056b3;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.add-btn:hover {
+    background-color: #004080;
+}
+
+/* Responsive styles */
+@media only screen and (max-width: 1024px) {
+    .product-card {
+        width: calc(33.33% - 40px);
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .product-card {
+        width: calc(50% - 40px);
+    }
+}
+
+
+@media only screen and (max-width: 730px) {
+    .product-card {
+        width: calc(70% - 40px);
+
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .product-card {
+        width: calc(100% - 40px);
+    }
+}
+
+/*CART PAGE*/
+
+.cart-page{
+    margin: 80px auto;
+}
+
+.cart-page table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cart-info{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+th{
+    text-align: left;
+    padding: 5px;
+    color: #fff;
+    background: #0056b3;
+    font-weight: normal;
+}
+
+td{
+    padding: 10px 5px;
+}
+
+td input{
+    width: 40px;
+    height: 30px;
+    padding: 5px;
+}
+
+td a{
+    color: #0056b3;
+}
+
+td img{
+    width: 90px;
+    height: 90px;
+
+}
+
+.total{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.total table{
+    border-top: 3px solid #0056b3;
+    width: 100%;
+    max-width: 350px;
+}
+
+/* Center and style the empty cart message */
+    .empty-cart-message {
+    background-color: rgba(255, 255, 255, 0.8); /* Make it a little transparent */
+    padding: 20px;
+    font-family: 'Arial', sans-serif; 
+    font-size: 24px; 
+    color: #FF5733; 
+    text-align: center; 
+    margin-top: 0
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+}

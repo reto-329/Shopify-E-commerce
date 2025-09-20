@@ -1,0 +1,56 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore node modules (if any)
+node_modules/
+
+# Ignore Composer dependencies (if any)
+vendor/
+
+# Ignore environment files
+.env
+.env.*
+
+# Ignore log files
+*.log
+
+# Ignore IDE/project files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Ignore OS generated files
+*.swp
+*.bak
+*.tmp
+
+# Ignore PHPStorm project files
+*.iml
+
+# Ignore database config and sensitive files
+/db/db_config.php
+/db/auth.php
+/customer/db/auth.php
+
+# Ignore product images and uploads
+product_images/
+merchant/business_certificate/
+merchant/img/
+img/webalizer/
+
+# Ignore other possible uploads
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.svg
+
+# Ignore backup files
+*~
+
+# Ignore compiled CSS/JS (if any build process)
+css/*.css.map
+js/*.js.map
